@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "local.repi.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["PlayerBodyMixin", "PlayerPoseOffsetMixin", "CameraMixin", "ItemInHandLayerMixin", "HeldItemMixin", "WorldFrameMixin"],
+  "injectors": {"defaultRequire": 1}
+}
+
+
+
+
+

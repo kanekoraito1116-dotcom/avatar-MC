@@ -1,0 +1,21 @@
+.gradle/
+build/
+run/
+out/
+.idea/
+*.iml
+*.class
+*.log
+*.mcavatar
+*.unitypackage
+*.zip
+# Third-party models, textures, expression data and recorded motion stay local.
+/src/main/resources/assets/repiplayer/*.bin
+/src/main/resources/assets/repiplayer/*.txt
+/src/main/resources/assets/repiplayer/*.tsv
+/src/main/resources/assets/repiplayer/menu.json
+/src/main/resources/assets/repiplayer/textures/
+/unity/Library/
+/unity/Logs/
+/unity/Temp/
+/unity/UserSettings/
