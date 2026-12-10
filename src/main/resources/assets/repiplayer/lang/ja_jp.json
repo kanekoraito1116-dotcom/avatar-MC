@@ -1,7 +1,7 @@
 {
-  "key.repiplayer.wheel": "レピのアクションメニュー",
-  "key.repiplayer.mirror": "レピの顔ミラー切替",
-  "key.categories.repiplayer": "レピ",
+  "key.repiplayer.wheel": "アバターのアクションメニュー",
+  "key.repiplayer.mirror": "アバターの顔ミラー切替",
+  "key.categories.repiplayer": "avatar MC",
   "key.repiplayer.motion": "変換モーションをプレビュー",
   "message.repiplayer.no_preview": "preview.rmc がありません",
   "key.repiplayer.avatar": "アバター切替",

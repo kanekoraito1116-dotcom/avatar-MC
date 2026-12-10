@@ -1,4 +1,4 @@
-# RepiPlayer
+# avatar MC
 
 Unity のアバターを Minecraft Java 版のプレイヤーモデルとして使う NeoForge MOD です。
 
